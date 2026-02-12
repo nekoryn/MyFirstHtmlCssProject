@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>главная</title>
+    <link rel="stylesheet" href="static/styles/normalize.css">
+    <link rel="stylesheet" href="static/styles/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="SiteLogoHref">
+            <picture>
+                <source media="(max-width: 739px)" srcset="static/images/Logo.svg">
+                <source media="(min-width: 740px)" srcset="static/images/LogoTabletDesctop.svg">
+                <img src="static/images/LogoTabletDesctop.svg" alt="лого" class="SiteLogo">
+            </picture>
+            <picture>
+                <source media="(max-width: 739px)" srcset="static/images/LogoHover.svg">
+                <source media="(min-width: 740px)" srcset="static/images/LogoDesktopAndTabletHover.svg">
+                <img src="static/images/LogoDesktopAndTabletHover.svg" alt="лого" class="SiteLogoHover">
+            </picture>
+        </a>
+        <nav>
+            <a href="#">О ресторане</a>
+            <a href="#">Меню</a>
+            <a href="#">Доставка и оплата</a>
+            <a href="#">Контакты</a>
+        </nav>
+        <button class="cart">
+            <img src="static/images/cart.svg" alt="корзина" id="cart">
+            <img src="static/images/CartHover.svg" alt="корзина" id="cartHover">
+            <img src="static/images/cartActive.svg" alt="корзина" id="cartActive">
+        </button>
+        <button class="BurgerMenuButton">
+            <img src="static/images/burger-menu.svg" alt="бургер-меню" id="burger">
+            <img src="static/images/burgerHover.svg" alt="бургер-меню" id="burgerHover">
+        </button>
+    </header>
+    <main>
+        <section class="banner">
+            <p class="RestorauntTitle">aquarim</p>
+            <picture>
+
+                <source media="(max-width: 739px)" srcset="static/images/shrimp.png">
+
+                <source media="(max-width: 1199px)" srcset="static/images/shrimpTablet.png">
+
+                <source media="(min-width: 1200px)" srcset="static/images/shrimpDesctop.png">
+
+                <img src="static/images/shrimpDesctop.png" alt="креветка" class="ShrimpImg">
+            </picture>
+
+            <h1 class="title">Рыбный <span>ресторан</span></h1>
+            <div class="radialGradient"></div>
+            <div class="bannerContainer">
+                <div class="BannerMainContainer">
+                    <p>Откройте для себя мир изысканных вкусов с нашими рыбными деликатесами, приготовленными специально
+                        для
+                        вас</p>
+                    <a href="#" class="mainBannerContainerMenuButton">Меню</a>
+                </div>
+                <div class="FFnDContainer">
+                    <div class="FreshFishBlock">
+                        <img src="static/images/fishicon.svg" alt="иконка рыбы">
+                        <p>Свежая рыба из наших аквариумов — гарантированная свежесть</p>
+                    </div>
+                    <div class="DeliveryBlock">
+                        <img src="static/images/deliveryicon.svg" alt="иконка доставки">
+                        <p>Качественная доставка, где горячие блюда сохраняют свой вкус</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="title">
+                <h2><span class="caption">О ресторане</span><span id="Title">История рыбного</span> искушения</h2>
+            </div>
+            <div class="OurHistoryContainer">
+                <picture>
+                    <source media="(max-width: 739px)" srcset="static/images/chiefimage.jpg">
+                    <source media="(max-width: 1199px)" srcset="static/images/chiefimageTablet.jpg">
+                    <source media="(min-width: 1200px)" srcset="static/images/chiefimageDesctop.jpg">
+                    <img class="chiefImage" src="static/images/chiefimageDesctop.jpg" alt="шеф">
+                </picture>
+                <div class="OurHistoryTextBlock">
+                    <p class="OurHistoryText">Наша история началась с мечты о создании места, где каждый может
+                        насладиться непревзойденным
+                        вкусом свежей рыбы прямо у себя дома. Мы поставили перед собой задачу предложить нечто большее,
+                        чем просто блюда из рыбы - мы хотели подарить вам настоящее морское путешествие.</p>
+                    <p>Мы - это место, где каждая деталь имеет значение. </p>
+                    <a class="HrefButton" id="HrefButton1" href="#">Узнать больше</a>
+                </div>
+            </div>
+        </section>
+        <section class="menu">
+            <div class="menuTitle">
+                <h2><span class="caption">Меню</span><span id="Title">Блюда, которые навсегда</span> запомнятся вам</h2>
+            </div>
+            <div class="dishes">
+                <picture>
+                    <source media="(max-width: 739px)" srcset="static/images/dishimage1.jpg">
+                    <source media="(max-width: 1199px)" srcset="static/images/dishimage1Tablet.jpg">
+                    <source media="(min-width: 1200px)" srcset="static/images/dishimage1Desctop.jpg">
+                    <img class="dishImage" src="static/images/dishimage1Desctop.jpg" alt="блюдо 1">
+                </picture>
+                <div class="MenuBlockcontainer">
+                    <h3>Морской бриз</h3>
+                    <p class="MenuBlockcontainerText">Тарелка морепродуктов, включающая сочные кусочки краба, ароматные
+                        креветки и нежные
+                        мидии, подается с фирменным соусом и свежими зелеными травами. </p>
+                    <div class="PriceAndWeight">
+                        <p class="Price">1300 рублей</p>
+                        <p class="Weight">150 г</p>
+                    </div>
+                    <div class="cartMenuBtn">
+                        <button class="buttonWithText">
+                            <span>В корзину</span>
+                        </button>
+                        <div class="activeMenuBtn">
+                                <button><img src="static/images/delete.svg" alt=""></button>
+                                <p>1</p>
+                                <button><img src="static/images/add.svg" alt=""></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="arrow">
+                    <button class="arrowButton">
+                        <img id="arrowLeft" src="static/images/leftarrow.svg" alt="левая стрелка">
+                        <img id="arrowLeftHover" src="static/images/ArrowLeftHover.svg" alt="левая стрелка">
+                        <img id="arrowLeftActive" src="static/images/ArrowLeftActive.svg" alt="левая стрелка">
+                    </button>
+                    <button class="arrowButton">
+                        <img id="arrowRight" src="static/images/rightarrow.svg" alt="правая стрелка">
+                        <img id="arrowRightHover" src="static/images/ArrowRightHover.svg" alt="правая стрелка">
+                        <img id="arrowRightActive" src="static/images/ArrowRightActive.svg" alt="правая стрелка">
+                    </button>
+                </div>
+            </div>
+            <a class="MenuHrefButton" href="#">Перейти в меню</a>
+        </section>
+        <section class="delivery">
+            <div class="title">
+                <h2><span class="caption">Доставка</span><span id="Title">Быстро, удобно, надежно</span> доставка по
+                    Москве и МО</h2>
+            </div>
+            <div class="content">
+                <picture>
+                    <source media="(max-width: 739px)" srcset="static/images/deliveryimage.jpg">
+                    <source media="(max-width: 1199px)" srcset="static/images/deliveryimageTablet.jpg">
+                    <source media="(min-width: 1200px)" srcset="static/images/deliveryimageDesctop.jpg">
+                    <img src="static/images/deliveryimageDesctop.jpg" class="deliveryImage" alt="доставка">
+                </picture>
+                <div class="prosAndCons">
+                    <div class="DeliveryProsOnT">
+                        <div class="DeliveryProsOne">
+                            <div class="subtitle">
+                                <h3><span class="DeliveryProsNum">01</span> термосумки для сохранения тепла</h3>
+                            </div>
+                            <p>Мы доставляем в специальных термосумках, чтобы сохранить температуру и свежесть блюд</p>
+                        </div>
+                        <div class="DeliveryProsTwo">
+                            <div class="subtitle">
+                                <h3><span class="DeliveryProsNum">02</span> Горячее и свежее</h3>
+                            </div>
+                            <p>Ваш заказ не успеет остыть и не потеряет своего вкуса в пути</p>
+                        </div>
+                    </div>
+                    <div class="DeliveryProsThree">
+                        <div class="subtitle">
+                            <h3><span class="DeliveryProsNum">03</span> <span>Качество</span> как в ресторане</h3>
+                        </div>
+                        <p><span>Вы получите блюда в том виде,</span> <span>в котором их приготовил повар</span> -
+                            свежими,
+                            вкусными и красивыми,
+                            чтобы насладиться непревзойденным вкусом дома</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="review">
+            <div class="title">
+                <h2><span class="caption">отзывы</span><span id="Title">Бесценные отзывы </span>доказывающие наше
+                    мастерство</h2>
+            </div>
+            <div class="TextContainer">
+                <p>Мы гордимся доверием наших клиентов и ценим каждый отзыв, который вдохновляет нас становиться еще
+                    лучше</p>
+                <div class="arrow">
+                    <button class="arrowButton">
+                        <img id="arrowLeft" src="static/images/leftarrow.svg" alt="левая стрелка">
+                        <img id="arrowLeftHover" src="static/images/ArrowLeftHover.svg" alt="левая стрелка">
+                        <img id="arrowLeftActive" src="static/images/ArrowLeftActive.svg" alt="левая стрелка">
+                    </button>
+                    <button class="arrowButton">
+                        <img id="arrowRight" src="static/images/rightarrow.svg" alt="правая стрелка">
+                        <img id="arrowRightHover" src="static/images/ArrowRightHover.svg" alt="правая стрелка">
+                        <img id="arrowRightActive" src="static/images/ArrowRightActive.svg" alt="правая стрелка">
+                    </button>
+                </div>
+            </div>
+            <div class="reviewBlock">
+                <ul class="blockReview">
+                    <div class="reviewItemOne">
+                        <picture>
+                            <source media="(max-width: 739px)" srcset="static/images/reviewpreview.svg">
+                            <source media="(min-width: 740px)" srcset="static/images/reviewpreviewDesctopAndTablet.svg">
+                            <img src="static/images/reviewpreviewDesctopAndTablet.svg"
+                                alt="кликните на отзыв чтобы узнать больше">
+                        </picture>
+                    </div>
+                    <button class="reviewButton">
+                        <picture>
+                            <source media="(max-width: 739px)" srcset="static/images/review1.jpg">
+                            <source media="(min-width: 740px)" srcset="static/images/review1DesctopAndTablet.jpg">
+                            <img src="static/images/review1DesctopAndTablet.jpg" alt="Первый отзыв" class="reviewItem">
+                        </picture>
+                    </button>
+                    <button class="reviewButton">
+                        <picture>
+                            <source media="(max-width: 739px)" srcset="static/images/review2.jpg">
+                            <source media="(min-width: 740px)" srcset="static/images/review2DesctopAndTablet.jpg">
+                            <img src="static/images/review2DesctopAndTablet.jpg" alt="Второй отзыв" class="reviewItem">
+                        </picture>
+                    </button>
+                    <button class="reviewButton">
+                        <picture>
+                            <source media="(max-width: 739px)" srcset="static/images/review3.jpg">
+                            <source media="(min-width: 740px)" srcset="static/images/review3DesctopAndTablet.jpg">
+                            <img src="static/images/review3DesctopAndTablet.jpg" alt="Третий отзыв" class="reviewItem">
+                        </picture>
+                    </button>
+                    <button class="reviewButton">
+                        <picture>
+                            <source media="(max-width: 739px)" srcset="static/images/review4.jpg">
+                            <source media="(min-width: 740px)" srcset="static/images/review4DesctopAndTablet.jpg">
+                            <img src="static/images/review4DesctopAndTablet.jpg" alt="Четвертый отзыв"
+                                class="reviewItem">
+                        </picture>
+                    </button>
+                    <button class="reviewButton">
+                        <picture>
+                            <source media="(max-width: 739px)" srcset="static/images/review5.jpg">
+                            <source media="(min-width: 740px)" srcset="static/images/review5DesctopAndTablet.jpg">
+                            <img src="static/images/review5DesctopAndTablet.jpg" alt="Пятый отзыв" class="reviewItem">
+                        </picture>
+                    </button>
+                </ul>
+            </div>
+        </section>
+        <section class="sale">
+            <div class="saleTitle">
+                <h2><span class="caption">Акции</span><span id="Title">Оазис выгодных</span> предложений</h2>
+            </div>
+            <div class="promotion">
+                <picture>
+                    <source media="(max-width: 739px)" srcset="static/images/dishimage2.jpg">
+                    <source media="(max-width: 1199px)" srcset="static/images/dishimage2Tablet.jpg">
+                    <source media="(min-width: 1200px)" srcset="static/images/dishimage2Desctop.jpg">
+                    <img class="dishImageTwo" src="static/images/dishimage2Desctop.jpg" alt="блюдо 2">
+                </picture>
+                <div class="saleBlockcontainer">
+                    <h3>Скидка 15% на первый заказ</h3>
+                    <p>Воспользуйтесь этой прекрасной возможностью и откройте для себя мир изысканных
+                        морских деликатесов, которыми славится наш ресторан</p>
+                    <button class="buttonWithText">Забрать скидку</button>
+                </div>
+                <div class="saleNavigation">
+                    <div class="arrow">
+                        <button class="arrowButton">
+                        <img id="arrowLeft" src="static/images/leftarrow.svg" alt="левая стрелка">
+                        <img id="arrowLeftHover" src="static/images/ArrowLeftHover.svg" alt="левая стрелка">
+                        <img id="arrowLeftActive" src="static/images/ArrowLeftActive.svg" alt="левая стрелка">
+                    </button>
+                    <button class="arrowButton">
+                        <img id="arrowRight" src="static/images/rightarrow.svg" alt="правая стрелка">
+                        <img id="arrowRightHover" src="static/images/ArrowRightHover.svg" alt="правая стрелка">
+                        <img id="arrowRightActive" src="static/images/ArrowRightActive.svg" alt="правая стрелка">
+                    </button>
+                    </div>
+                </div>
+        </section>
+        <section class="reservation">
+            <div class="title">
+                <h2><span class="caption">Бронь</span><span id="Title">Забронируйте свое место</span> за лучшим столом
+                </h2>
+            </div>
+            <div class="content">
+                <picture>
+                    <source media="(max-width: 739px)" srcset="static/images/dishimage3.jpg">
+                    <source media="(max-width: 1199px)" srcset="static/images/dishimage3Tablet.jpg">
+                    <source media="(min-width: 1200px)" srcset="static/images/dishimage3Desctop.jpg">
+                    <img src="static/images/dishimage3Desctop.jpg" alt="блюдо 3" class="dishImageThree">
+                </picture>
+                <form action="#">
+                    <label class="label1" for="clientFIO">Имя:</label>
+                    <input type="text" name="clientFIO" id="clientFIO" class="clientFIO">
+                    <label class="label2" for="ClientTelephoneNumber">Телефон:</label>
+                    <input type="text" name="ClientTelephoneNumber" id="ClientTelephoneNumber" class="ClientPhone">
+                    <label class="label3" for="date">Дата:</label>
+                    <input type="text" name="date" id="date" class="date">
+                    <label class="label4" for="time">Время:</label>
+                    <input type="text" name="time" id="time" class="time">
+                    <label class="label5" for="NumberOfClients">Кол-во гостей:</label>
+                    <input type="text" name="NumberOfClients" id="NumberOfClients" class="NOF">
+                    <label class="label6" for="YourWishes">Ваши пожелания:</label>
+                    <textarea name="YourWishes" id="YourWishes" class="YourWishes"></textarea>
+
+                    <button type="submit" class="buttonWithText">Забронировать</button>
+                </form>
+            </div>
+        </section>
+        <section class="contact">
+            <div class="title">
+                <h2><span class="caption">Контакты</span><span id="Title">Морская атомсфера,</span> объединяющая людей
+                </h2>
+            </div>
+            <div class="content">
+                <picture>
+                    <source media="(max-width: 739px)" srcset="static/images/contactimage.jpg">
+                    <source media="(max-width: 1199px)" srcset="static/images/contactimageTablet.jpg">
+                    <source media="(min-width: 1200px)" srcset="static/images/contactImageDesctop.jpg">
+                    <img src="static/images/contactImageDesctop.jpg" alt="морская атмосфера" class="contactImage">
+                </picture>
+                <div class="container">
+                    <h3><span id="contactTitleWrap">Если у вас</span> <span id="contactTitleNoWrap">остались
+                            вопросы:</span></h3>
+                    <div class="TelephoneNumberInfo">
+                        <button class="phoneBtn">
+                            <img src="static/images/telephoneicon.svg" alt="телефон" id="phone">
+                            <img src="static/images/phoneHover.svg" alt="телефон" id="phoneHov">
+                            <p>+7 (965) 478-89-76</p>
+                        </button>
+                    </div>
+                    <div class="EmailInfo">
+                        <button class="emailBtn">
+                            <img src="static/images/emailicon.svg" alt="почта" id="email">
+                            <img src="static/images/emailHover.svg" alt="почта" id="emailHov">
+                            <p>aquarim@gmail.com</p>
+                        </button>
+                    </div>
+                    <h3 class="AdressSubtitle">Адрес:</h3>
+                    <div class="addressinfo">
+                        <button class="addressBtn">
+                            <img src="static/images/addressicon.svg" alt="адрес" id="address">
+                            <img src="static/images/addressHover.svg" alt="адрес" id="addressHov">
+                            <p>г. Москва, ул. Тверская, д.8</p>
+                        </button>
+                    </div>
+                    <h3 class="SocialListSubtitle"><span id="contactTitleWrap">Мы в социальных</span> сетях:</h3>
+                    <div class="SocialList">
+                        <a class="SociallistItem" href="#">
+                            <img src="static/images/instagram.svg" alt="иконка инстаграма" id="insta">
+                            <img src="static/images/instagramHover.svg" alt="иконка инстаграма" id="instaHover">
+                            <img src="static/images/instagramActive.svg" alt="иконка инстаграма" id="instaActive">
+                        </a>
+                        <a class="SociallistItem" href="#">
+                            <img src="static/images/telegram.svg" alt="иконка телеграма" id="tele">
+                            <img src="static/images/telegramHover.svg" alt="иконка телеграма" id="teleHover">
+                            <img src="static/images/telegramActive.svg" alt="иконка телеграма" id="teleActive">
+                        </a>
+                        <a class="SociallistItem" href="#">
+                            <img src="static/images/vk.svg" alt="иконка вк" id="vk">
+                            <img src="static/images/vkHover.svg" alt="иконка вк" id="vkHover">
+                            <img src="static/images/vkActive.svg" alt="иконка вк" id="vkActive">
+                        </a>
+                        <a class="SociallistItem" href="#">
+                            <img src="static/images/youtube.svg" alt="иконка ютуба" id="yt">
+                            <img src="static/images/youtubeHover.svg" alt="иконка ютуба" id="ytHover">
+                            <img src="static/images/youtubeActive.svg" alt="иконка ютуба" id="ytActive">
+                        </a>
+                    </div>
+                </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="AboutUs">
+                <p class="AquarimCopyrightText">© 2018-2025 aquarim</p>
+                <div class="AboutRestoraunt">
+                    <h3>О ресторане</h3>
+                    <ul>
+                        <li><a href="#">О шефе</a></li>
+                        <li><a href="#">Галерея</a></li>
+                        <li><a href="#">Новости</a></li>
+                        <li><a href="#">Команда</a></li>
+                    </ul>
+                </div>
+                <div class="ForCustomers">
+                    <h3>Для посетителей</h3>
+                    <ul>
+                        <li><a href="#">Меню</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="grid.html">Grid</a></li>
+                        <li><a href="form.html">Form</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="RestorauntTitle">aquarim</p>
+            <div class="DesingBySshultse">
+                <p><span class="PolicyPersonalDataText">Политика обработки персональных данных</span><span>Desing by
+                        @sshultse</span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,550 @@
+@font-face {
+    font-family: "Oceanic TRIAL regular";
+    src: url(/static/fonts/oceanic-font-family/TRIAL_Oceanic-Regular-BF6487cfe600a81.otf);
+}
+
+@font-face {
+    font-family: "Oceanic TRIAL Medium";
+    src: url(/static/fonts/oceanic-font-family/TRIAL_Oceanic-Medium-BF6487cfe5e2078.otf);
+}
+
+@font-face {
+    font-family: "Gilory Regular";
+    src: url(/static/fonts/Gilroy-2/gilroy-regular.ttf);
+}
+
+@font-face {
+    font-family: "Gilory Medium";
+    src: url(/static/fonts/Gilroy-2/gilroy-medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Gilory Semi-Bold";
+    src: url(/static/fonts/Gilroy-2/gilroy-semibold.ttf);
+    font-weight: 500;
+}
+
+body {
+    background-color: var(--dark-blue);
+}
+h1 {
+    font-family: "Oceanic TRIAL Medium";
+    font-size: 4.2rem;
+    text-transform: uppercase;
+    color: var(--text-color);
+    line-height: 100%;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-family: "Oceanic TRIAL Medium";
+    font-size: 2.6rem;
+    text-transform: uppercase;
+    color: var(--text-color);
+    line-height: 110%;
+    margin-top: 0;
+    margin-bottom: 3rem;
+}
+
+h3 {
+    font-family: "Oceanic TRIAL regular";
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: var(--text-color);
+    line-height: 110%;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+p {
+    font-family: "Gilory Regular";
+    font-size: 1.2rem;
+    line-height: 120%;
+    color: var(--text-color);
+    margin: 0;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+html:root {
+    font-size: 62.5%;
+    --dark-blue: rgba(1, 24, 69, 1);
+    --blue: rgba(65,100,171,1);
+    --text-color: rgba(232,237,255,1);
+    --back-button-color: rgba(254,106,60,1);
+    --light-blue: rgba(73,97,146,1);
+    --footer-blue: rgba(52, 80, 137, 1);
+    --footer-dark-blue: rgba(37, 63, 117, 1);
+    --IndentTypeOne: 2.2rem;
+
+    --white: rgba(255, 255, 255, 1);
+    --yellow: rgba(230, 204, 1, 1);
+    --blue-pitMond: rgba(0, 98, 168, 1);
+    --black: rgba(0, 0, 0, 1);
+}
+/*Header*/
+header>nav, 
+.cart {
+    display: none;
+}
+
+header {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    max-width: 120rem;
+    min-width: 29rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.SiteLogo {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.BurgerMenuButton {
+    padding: 0;
+    height: 3.6rem;
+    width: 3.6rem;
+    margin-top: 1.6rem;
+    background-color: var(--dark-blue);
+    border-style: none;
+}
+
+.BurgerMenuButton:hover {
+    cursor: pointer;
+    opacity: 50%;
+}
+.SiteLogo:hover {
+    opacity: 50%;
+}
+
+/* GRID SECTION */
+.pitMondrianPic{
+    margin: 0 auto 0 auto;
+    width: 29rem;
+    height: 29rem;
+    border-color: var(--white);
+    border-style: solid;
+    border-width: 0.05rem;
+    grid-gap: 3rem;
+    display: grid;
+    grid-template-columns: .5fr .5fr;
+    background-color: var(--black);
+    margin-bottom: 4rem;
+}
+
+.white{
+    background-color: var(--white);
+}
+.yellow{
+    background-color: var(--yellow);
+}
+.black{
+    background-color: var(--black);
+}
+.blue{
+    background-color: var(--blue-pitMond);
+}
+.left{
+    grid-template-rows: .1fr .7fr .2fr;
+    display: grid;
+    grid-gap: 3rem;
+}
+.leftMid{
+    display: grid;
+    grid-template-rows: .5fr .5fr;
+    grid-gap: 3rem;
+}
+.leftTopCentr{
+    display: grid;
+    grid-template-columns: .4fr .6fr;
+    grid-gap: 3rem;
+}
+.leftBottom{
+    display: grid;
+    grid-gap: 3rem;
+    grid-template-columns: .4fr .6fr;
+}
+.right{
+    display: grid;
+    grid-gap: 3rem;
+    grid-template-rows: .1fr .7fr .2fr;
+}
+.rightTop{
+    display: grid;
+    grid-gap: 3rem;
+    grid-template-columns: .8fr .2fr;
+}
+
+/* CHART SECTION */
+.imageBox>img{
+    width: 100%;
+    background-color: var(--white);
+}
+.image1{    
+    grid-area: image1;
+}
+.image2{
+    grid-area: image2;
+}
+.image3{
+    grid-area: image3;
+}
+.image4{
+    grid-area: image4;
+}
+.image5{
+    grid-area: image5;
+}
+.image6{
+    grid-area: image6;
+}
+.chartSection{
+    grid-template-columns: .2fr .8fr;
+    gap: 1rem;
+    justify-items: center;
+    display: grid;
+}
+.chartNavBar{
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    margin: 0 0 0 1.5rem;
+    height: fit-content;
+}
+.chartNavBar>a{
+    font-family: 'Gilory Regular';
+}
+.chartNavBar>a:hover{
+    opacity: 50%;
+}
+.imageBox{
+    display: grid;
+	justify-items: center;
+	grid-template-columns: repeat(6, 1fr);
+	gap: 10px;
+    grid-template-areas: 
+        "image1 image1 image1 image1 image1 image1"
+        "image2 image2 image3 image3 image4 image4"
+        "image5 image5 image5 image6 image6 image6";
+}
+
+/* IMAGE LINK SECTION */
+.imageLinkSect{
+    display: grid;
+    margin: 4rem 1.5rem 0 1.5rem;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+.imageLinkSect>div>img{
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    background-color: var(--white);
+}
+.imageLinkSect>*{
+	display: grid;
+	place-items: center;
+}
+.imageLinkSect>*>*{
+	grid-area: 1 / 1 / 2 / 2;
+}
+.imageLinkSect>div>a{
+    font-size: 2rem;
+    padding: 1rem 2rem 1rem 2rem;
+    width: fit-content;
+    background-color: var(--back-button-color);
+    border-radius: 0.5rem;
+}
+.imageLinkSect>div>a:hover{
+    opacity: 50%;
+}
+/*Footer*/
+footer{
+    margin-top: 8rem;
+    background-color: var(--footer-blue);
+}
+footer>.container{
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+}
+footer>.container>.AboutUs{
+    text-align: center;
+    margin-top: 3rem;
+    max-width: 59rem;
+    min-width: 29rem;
+}
+footer>.container>.AboutUs>.AboutRestoraunt>ul{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 1.6rem;
+    margin-bottom: 2rem;
+}
+footer>.container>.AboutUs>.AboutRestoraunt>ul>li{
+    margin-bottom: 0.8rem;
+    font-family: "Gilory Regular";
+    font-size: 1.2rem;
+    line-height: 120%;
+}
+footer>.container>.AboutUs>.AboutRestoraunt>ul>li:hover{
+    opacity: 50%;
+}
+footer>.container>.AboutUs>.ForCustomers>ul{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 1.6rem;
+    margin-bottom: 0;
+}
+footer>.container>.AboutUs>.ForCustomers>ul>li{
+    margin-bottom: 0.8rem;
+    font-family: "Gilory Regular";
+    font-size: 1.2rem;
+    line-height: 120%;
+}
+footer>.container>.AboutUs>.ForCustomers>ul>li:hover{
+    opacity: 50%;
+}
+footer>.container>.RestorauntTitle{
+    text-transform: uppercase;
+    font-family: "Oceanic TRIAL regular";
+    color: var(--footer-dark-blue);
+    font-size: 6.2rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+footer>.container>.DesingBySshultse>.PolicyPersonalDataText{
+    margin-bottom: 1rem;
+}
+footer>.container>.AquarimCopyrightText{
+    font-size: 1.5rem;
+}
+
+
+
+/* TABLET */
+@media (min-width: 740px) {
+    header,
+    footer>.container, .gridSection{
+        width: 740px;
+        margin-right: auto;
+        margin-left: auto;
+        padding: 0;
+    }
+    .gridSection{
+        margin-bottom: 8rem;
+    }
+    main>.chartSection{
+        width: 740px;
+        margin-right: auto;
+        margin-left: auto;
+        padding: 0;
+        margin-bottom: 8rem;
+    }
+    main>.imageLinkSect{
+        width: 740px;
+        margin-right: auto;
+        margin-left: auto;
+        padding: 0;
+        margin-bottom: 8rem;
+    }
+    footer>.container{
+        padding: 6rem 0 6rem 0;
+    }
+    .chartSection>.chartNavBar>a{
+        font-size: 1.6rem;
+    }
+    h1 {
+        font-size: 5.2rem;
+        line-height: 100%;
+    }
+
+    h2 {
+        font-size: 3.6rem;
+        line-height: 105%;
+    }
+
+    h3 {
+        font-size: 2.6rem;
+        line-height: 105%;
+    }
+
+    p {
+        font-size: 1.6rem;
+        line-height: 120%;
+    }
+
+    label {
+        font-size: 1.6rem;
+        line-height: 120%;
+    }
+    input{
+        font-size: 1.6rem;
+    }
+    .buttonWithText {
+        font-size: 1.8rem;
+        line-height: 120%;
+    }
+    .pitMondrianPic{
+        width: 74rem;
+        height: 74rem;
+    }
+    /* HEADER */
+    .SiteLogo {
+        width: 15.1rem;
+    }
+    /* FOOTER */
+   footer>.container>.RestorauntTitle{
+    font-size: 15.8rem;
+   }
+   footer>.container>.DesingBySshultse>p{
+    display: flex;
+    justify-content: space-between;
+   }
+   footer>.container>.DesingBySshultse>.PolicyPersonalDataText{
+    display: inline;
+   }
+   footer>.container>.AboutUs{
+    display: flex;
+    gap: 5rem;
+   }
+   footer>.container>.AboutUs>.AboutRestoraunt{
+    text-align: left;
+   }
+   footer>.container>.AboutUs>.ForCustomers{
+    text-align: left;
+   }
+   footer>.container>.AboutUs>.ForCustomers>ul>li>a{
+    font-size: 1.6rem;
+   }
+   footer>.container>.AboutUs>.AboutRestoraunt>ul>li>a{
+    font-size: 1.6rem;
+   }
+
+}
+
+/* DESCTOP */
+@media (min-width: 1200px) {
+    header,
+    footer>.container, .gridSection{
+        width: 1200px;
+        margin-right: auto;
+        margin-left: auto;
+        padding: 0;
+    }
+    .gridSection{
+        margin-bottom: 15rem;
+    }
+    main>.chartSection{
+        width: 1200px;
+        margin-right: auto;
+        margin-left: auto;
+        padding: 0;
+        margin-bottom: 15rem;
+    }
+    main>.imageLinkSect{
+        width: 1200px;
+        margin-right: auto;
+        margin-left: auto;
+        padding: 0;
+        margin-bottom: 15rem;
+    }
+    h1 {
+        font-size: 8rem;
+        line-height: 100%;
+    }
+
+    h2 {
+        font-size: 5.6rem;
+        line-height: 105%;
+    }
+
+    h3 {
+        font-size: 3.6rem;
+        line-height: 105%;
+    }
+    .chartSection>.chartNavBar>a{
+        font-size: 1.8rem;
+    }
+    p {
+        font-size: 1.8rem;
+        line-height: 120%;
+    }
+
+    label {
+        font-size: 1.8rem;
+        line-height: 120%;
+    }
+    .buttonWithText {
+        font-size: 1.8rem;
+        line-height: 120%;
+    }
+
+    footer>.container>.RestorauntTitle{
+    font-size: 25.6rem;
+   }
+   .pitMondrianPic{
+        width: 120rem;
+        height: 120rem;
+    }
+   /* HEADER */
+   header>nav{
+    display: flex;
+    gap: 3.6rem;
+    margin-top: 1rem;
+    height: 6.2rem;
+    vertical-align: middle;
+   }
+   header>nav>a{
+    font-size: 1.6rem;
+    font-family: "Gilory Regular";
+    display: grid;
+    place-items: center;
+   }
+   header>nav>a:hover{
+    opacity: 50%;
+   }
+   header>.cart{
+    display: block;
+    background-color: var(--dark-blue);
+    border-style: none;
+    width: fit-content;
+    padding: 0;
+    height: 5.6rem;
+    margin-top: 1.3rem  ;
+   }
+   header>.cart:hover{
+    opacity: 50%;
+    cursor: pointer;
+   }
+   header>.BurgerMenuButton{
+    display: none;
+   }
+   /* FOOTER */
+    footer>.container{
+        padding: 6rem 12rem 6rem 12rem;
+    }
+    footer>.container>.AboutUs{
+        gap: 8.45rem;
+    }
+    footer>.container>.AboutUs>.AquarimCopyrightText{
+        margin-right: 35rem;
+        text-wrap: nowrap;
+        font-size: 1.8rem;
+    }
+    footer>.container>.AboutUs>.AboutRestoraunt>ul>li>a{
+        font-size: 1.8rem;
+    }
+    footer>.container>.AboutUs>.ForCustomers>ul>li>a{
+        font-size: 1.8rem;
+    }
+}

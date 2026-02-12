@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/styles/normalize.css">
+    <link rel="stylesheet" href="static/styles/form.css">
+    <title>Form</title>
+</head>
+<body>
+   <header>
+        <a href="index.html" class="SiteLogoHref">
+            <picture>
+                <source media="(max-width: 739px)" srcset="static/images/Logo.svg">
+                <source media="(min-width: 740px)" srcset="static/images/LogoTabletDesctop.svg">
+                <img src="static/images/LogoTabletDesctop.svg" alt="лого" class="SiteLogo">
+            </picture>
+            <picture>
+                <source media="(max-width: 739px)" srcset="static/images/LogoHover.svg">
+                <source media="(min-width: 740px)" srcset="static/images/LogoDesktopAndTabletHover.svg">
+                <img src="static/images/LogoDesktopAndTabletHover.svg" alt="лого" class="SiteLogoHover">
+            </picture>
+        </a>
+        <nav>
+            <a href="#">О ресторане</a>
+            <a href="#">Меню</a>
+            <a href="#">Доставка и оплата</a>
+            <a href="#">Контакты</a>
+        </nav>
+        <button class="cart">
+            <img src="static/images/cart.svg" alt="корзина" id="cart">
+            <img src="static/images/CartHover.svg" alt="корзина" id="cartHover">
+            <img src="static/images/cartActive.svg" alt="корзина" id="cartActive">
+        </button>
+        <button class="BurgerMenuButton">
+            <img src="static/images/burger-menu.svg" alt="бургер-меню" id="burger">
+            <img src="static/images/burgerHover.svg" alt="бургер-меню" id="burgerHover">
+        </button>
+    </header>
+    <main>
+        <h2>Form</h2>
+        <form action="//httpbin.org/post" method="post">
+            <h3>Личная информация</h3>
+            <label for="name" >Имя (обязательно!)</label>
+            <input type="text" id="name" name="name" placeholder="Введите имя" required="">
+            <label for="birthday">Дата рождения</label>
+            <input type="date" name="birthday" id="birthday">
+            <div class="sex">
+                <p>Пол</p>
+                <input type="radio" id="male" value="male" name="sex">
+                <label for="male">Муж</label>
+                <input type="radio" id="female" value="female" name="sex">
+                <label for="female">Жен</label>
+            </div>
+            <h3>Контактные данные</h3>
+            <label for="password">Пароль (обязательно!)</label>
+            <input type="password" id="password" name="password" placeholder="Введите пароль" required="">
+            <label for="email">Почта (обязательно!)</label>
+            <input type="email" id="email" name="email" placeholder="Введите почту" required="">
+            <label for="phoneNumber">Номер телефона</label>
+            <input type="text" id="phoneNumber" name="phoneNumber" placeholder="Введите номер телефона">
+            <div class="when">
+                <p>Когда вам будет удобно связаться с нами?</p>
+                <div>
+                    <input type="checkbox" id="Morning" value="morning" name="when">
+                    <label for="Morning">Утро</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="Noon" value="noon" name="when">
+                    <label for="Noon">День</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="evening" value="evening" name="when">
+                    <label for="evening">Вечер</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="night" value="night" name="when">
+                    <label for="night">Ночь</label>
+                </div>
+            </div>
+            <button class="buttonWithText" type="submit">Отправить данные</button>
+        </form>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="AboutUs">
+                <p class="AquarimCopyrightText">© 2018-2025 aquarim</p>
+                <div class="AboutRestoraunt">
+                    <h3>О ресторане</h3>
+                    <ul>
+                        <li><a href="#">О шефе</a></li>
+                        <li><a href="#">Галерея</a></li>
+                        <li><a href="#">Новости</a></li>
+                        <li><a href="#">Команда</a></li>
+                    </ul>
+                </div>
+                <div class="ForCustomers">
+                    <h3>Для посетителей</h3>
+                    <ul>
+                        <li><a href="#">Меню</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="grid.html">Grid</a></li>
+                        <li><a href="form.html">Form</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="RestorauntTitle">aquarim</p>
+            <div class="DesingBySshultse">
+                <p><span class="PolicyPersonalDataText">Политика обработки персональных данных</span><span>Desing by
+                        @sshultse</span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

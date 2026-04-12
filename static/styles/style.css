@@ -36,10 +36,12 @@ html:root {
     --footer-dark-blue: rgba(37, 63, 117, 1);
     --IndentTypeOne: 2.2rem;
 }
-::selection{
+
+::selection {
     background-color: var(--back-button-color);
     opacity: 50%;
 }
+
 body {
     background-color: var(--dark-blue);
 }
@@ -63,7 +65,7 @@ h2 {
     margin-top: 0;
     margin-bottom: 3rem;
 }
-    
+
 
 
 h3 {
@@ -144,7 +146,6 @@ body .mainContainerButton {
 .about,
 .delivery,
 .review,
-        border-color: var(--dark-blue);
 .reservation,
 .contact,
 .menuTitle,
@@ -161,20 +162,15 @@ body .mainContainerButton {
     border-style: none;
     position: relative;
 }
-#arrowLeft{
+
+#arrowLeft {
     position: absolute;
     top: 0;
     left: 0;
     transition: .3s;
 }
-#arrowLeftHover{
-    position: absolute;
-    top: 0;
-    left: 0;
-    opacity: 0;
-    transition: .3s;
-}
-#arrowLeftActive{
+
+#arrowLeftHover {
     position: absolute;
     top: 0;
     left: 0;
@@ -182,20 +178,7 @@ body .mainContainerButton {
     transition: .3s;
 }
 
-#arrowRight{
-    position: absolute;
-    top: 0;
-    left: 0;
-    transition: .3s;
-}
-#arrowRightHover{
-    position: absolute;
-    top: 0;
-    left: 0;
-    opacity: 0;
-    transition: .3s;
-}
-#arrowRightActive{
+#arrowLeftActive {
     position: absolute;
     top: 0;
     left: 0;
@@ -203,52 +186,83 @@ body .mainContainerButton {
     transition: .3s;
 }
 
-.arrowButton:hover{
+#arrowRight {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: .3s;
+}
+
+#arrowRightHover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: .3s;
+}
+
+#arrowRightActive {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: .3s;
+}
+
+.arrowButton:hover {
     cursor: pointer;
 }
 
-.arrowButton:hover #arrowLeft{
-    opacity: 0;
-}
-.arrowButton:hover #arrowLeftActive{
-    opacity: 0;
-}
-.arrowButton:hover #arrowLeftHover{
-    opacity: 1;
-}
-
-.arrowButton:hover #arrowRight{
-    opacity: 0;
-}
-.arrowButton:hover #arrowRightActive{
-    opacity: 0;
-}
-.arrowButton:hover #arrowRightHover{
-    opacity: 1;
-}
-
-.arrowButton:active #arrowLeft{
-    opacity: 0;
-}
-.arrowButton:active #arrowLeftActive{
-    opacity: 1;
-}
-.arrowButton:active #arrowLeftHover{
+.arrowButton:hover #arrowLeft {
     opacity: 0;
 }
 
-.arrowButton:active #arrowRight{
+.arrowButton:hover #arrowLeftActive {
     opacity: 0;
 }
-.arrowButton:active #arrowRightActive{
+
+.arrowButton:hover #arrowLeftHover {
     opacity: 1;
 }
-.arrowButton:active #arrowRightHover{
+
+.arrowButton:hover #arrowRight {
+    opacity: 0;
+}
+
+.arrowButton:hover #arrowRightActive {
+    opacity: 0;
+}
+
+.arrowButton:hover #arrowRightHover {
+    opacity: 1;
+}
+
+.arrowButton:active #arrowLeft {
+    opacity: 0;
+}
+
+.arrowButton:active #arrowLeftActive {
+    opacity: 1;
+}
+
+.arrowButton:active #arrowLeftHover {
+    opacity: 0;
+}
+
+.arrowButton:active #arrowRight {
+    opacity: 0;
+}
+
+.arrowButton:active #arrowRightActive {
+    opacity: 1;
+}
+
+.arrowButton:active #arrowRightHover {
     opacity: 0;
 }
 
 .arrow {
-        border-color: var(--dark-blue);
+    border-color: var(--dark-blue);
     margin-top: 2rem;
     display: none;
 }
@@ -276,10 +290,12 @@ body .mainContainerButton {
     background-color: var(--back-button-color);
     border-color: var(--back-button-color);
 }
+
 .HrefButton:active {
     background-color: var(--blue);
     border-color: var(--blue);
 }
+
 .MenuHrefButton {
     display: block;
     margin-top: var(--IndentTypeOne);
@@ -300,10 +316,12 @@ body .mainContainerButton {
     margin-left: auto;
     transition: .2s;
 }
+
 .MenuHrefButton:hover {
     background-color: var(--back-button-color);
     border-color: var(--back-button-color);
 }
+
 .MenuHrefButton:active {
     background-color: var(--blue);
     border-color: var(--blue);
@@ -339,25 +357,29 @@ header {
     margin-bottom: 1rem;
     position: absolute;
 }
-.SiteLogoHover{
+
+.SiteLogoHover {
     margin-top: 1rem;
     margin-bottom: 1rem;
     position: absolute;
     opacity: 0;
 }
+
 .SiteLogoHref:hover .SiteLogo {
     opacity: 0;
     transition: .5s;
 }
+
 .SiteLogoHref:hover .SiteLogoHover {
     opacity: 1;
     transition: .5s;
 }
 
-.SitelogoHref{
+.SitelogoHref {
     position: relative;
     display: inline-block;
 }
+
 .BurgerMenuButton {
     padding: 0;
     height: 3.6rem;
@@ -367,30 +389,35 @@ header {
     border-style: none;
 }
 
-.BurgerMenuButton{
+.BurgerMenuButton {
     position: relative;
 }
-#burger{
+
+#burger {
     position: absolute;
     top: 0;
     left: 0;
 }
-#burgerHover{
+
+#burgerHover {
     position: absolute;
     top: 0;
     left: 0;
     opacity: 0;
 }
-.BurgerMenuButton:hover{
+
+.BurgerMenuButton:hover {
     cursor: pointer;
 }
-.BurgerMenuButton:hover #burger{
+
+.BurgerMenuButton:hover #burger {
     opacity: 0;
 }
-        border-color: var(--dark-blue);
-.BurgerMenuButton:hover #burgerHover{
+
+.BurgerMenuButton:hover #burgerHover {
     opacity: 1;
 }
+
 /*Banner Section*/
 .banner>.RestorauntTitle {
     font-family: "Oceanic TRIAL regular";
@@ -461,9 +488,11 @@ header {
     border-width: 0.1rem;
     box-sizing: border-box;
 }
-.mainBannerContainerMenuButton:active{
+
+.mainBannerContainerMenuButton:active {
     background-color: var(--blue);
 }
+
 .FreshFishBlock {
     margin-top: 2rem;
     display: flex;
@@ -523,7 +552,6 @@ header {
 
 
 /*Menu Section*/
-        border-color: var(--dark-blue);
 .dishes>.arrow>.arrowButton {
     padding-left: 1.5rem;
     padding-right: 1.5rem;
@@ -587,7 +615,7 @@ header {
 }
 
 
-.activeMenuBtn{
+.activeMenuBtn {
     background-color: var(--dark-blue);
     display: flex;
     flex-direction: row;
@@ -597,32 +625,39 @@ header {
     justify-content: space-between;
     z-index: 1;
 }
-.activeMenuBtn>button{
+
+.activeMenuBtn>button {
     height: 5.1rem;
     width: 5.1rem;
 }
-.activeMenuBtn>button>img{
+
+.activeMenuBtn>button>img {
     height: 5.1rem;
     width: 5.1rem;
 }
-.activeMenuBtn>p{
+
+.activeMenuBtn>p {
     display: inline;
     align-self: center;
 }
-.activeMenuBtn>button{
+
+.activeMenuBtn>button {
     background-color: var(--dark-blue);
     border: none;
     padding: 0;
 }
-.cartMenuBtn{
+
+.cartMenuBtn {
     position: relative;
 }
-.cartMenuBtn>button{
+
+.cartMenuBtn>button {
     position: absolute;
     z-index: 3;
     right: 0;
 }
-.cartMenuBtn>button:active{
+
+.cartMenuBtn>button:active {
     display: none;
 }
 
@@ -678,7 +713,8 @@ header {
     background-color: var(--back-button-color);
     justify-content: center;
 }
-.reviewItemOne>picture{
+
+.reviewItemOne>picture {
     align-self: center;
 }
 
@@ -751,61 +787,75 @@ header {
     margin-bottom: 2rem;
     text-align: left;
 }
-.sale>.promotion>.saleBlockcontainer>.buttonWithText:active{
+
+.sale>.promotion>.saleBlockcontainer>.buttonWithText:active {
     background-color: var(--blue);
 }
 
 /*reservation section*/
-.reservation>.content>form>.label1{
+.reservation>.content>form>.label1 {
     grid-area: lb1;
     margin-right: 26.7rem;
 }
-.reservation>.content>form>.label2{
+
+.reservation>.content>form>.label2 {
     grid-area: lb2;
     margin-right: 24rem;
 }
-.reservation>.content>form>.label3{
+
+.reservation>.content>form>.label3 {
     grid-area: lb3;
     margin-right: 26rem;
 }
-.reservation>.content>form>.label4{
+
+.reservation>.content>form>.label4 {
     margin-left: 4.6rem;
     grid-area: lb3;
 }
-.reservation>.content>form>.label5{
+
+.reservation>.content>form>.label5 {
     grid-area: lb5;
     text-wrap: nowrap;
     margin-right: 20.9rem;
 }
-.reservation>.content>form>.label6{
+
+.reservation>.content>form>.label6 {
     grid-area: lb6;
     margin-right: 19.2rem;
 }
-.reservation>.content>form>.clientFIO{
+
+.reservation>.content>form>.clientFIO {
     grid-area: in1;
 }
-.reservation>.content>form>.ClientPhone{
-    grid-area: in2; 
+
+.reservation>.content>form>.ClientPhone {
+    grid-area: in2;
 }
-.reservation>.content>form>.date{
+
+.reservation>.content>form>.date {
     grid-area: in3;
     width: 11.84rem;
     margin-right: 15rem;
 }
-.reservation>.content>form>.time{
-    grid-area: in3; 
+
+.reservation>.content>form>.time {
+    grid-area: in3;
     width: 11.84rem;
     margin-left: 15rem;
 }
-.reservation>.content>form>.NOF{
-    grid-area: in5;     
+
+.reservation>.content>form>.NOF {
+    grid-area: in5;
 }
-.reservation>.content>form>.YourWishes{
-    grid-area: in6; 
+
+.reservation>.content>form>.YourWishes {
+    grid-area: in6;
 }
-.reservation>.content>form>.buttonWithText{
+
+.reservation>.content>form>.buttonWithText {
     grid-area: btn;
 }
+
 .reservation>.content>form>input {
     width: 26.84rem;
     border-style: solid;
@@ -823,25 +873,30 @@ header {
     flex-direction: column;
     transition: .2s;
 }
-.reservation>.content>form>input:hover{
+
+.reservation>.content>form>input:hover {
     border-color: var(--light-blue);
 }
-.reservation>.content>form>.YourWishes:hover{
+
+.reservation>.content>form>.YourWishes:hover {
     border-color: var(--light-blue);
 }
-.reservation>.content>form>input:focus{
+
+.reservation>.content>form>input:focus {
     border: none;
     outline: none;
     background-color: var(--blue);
 }
-.reservation>.content>form>.YourWishes:focus{
+
+.reservation>.content>form>.YourWishes:focus {
     border: none;
     outline: none;
     background-color: var(--blue);
 }
-.reservation>.content>form{
+
+.reservation>.content>form {
     display: grid;
-    grid-template-areas: 
+    grid-template-areas:
         "lb1 lb1"
         "in1 in1"
         "lb2 lb2"
@@ -855,9 +910,11 @@ header {
         "btn btn"
     ;
 }
-.reservation>.content{
+
+.reservation>.content {
     text-align: center;
 }
+
 .reservation>.content>form>.buttonWithText {
     margin-top: 2rem;
     max-width: 74rem;
@@ -872,7 +929,7 @@ header {
     place-items: center;
 }
 
-.reservation>.content>form>.YourWishes{
+.reservation>.content>form>.YourWishes {
     height: 8rem;
     display: flex;
     width: 26.84rem;
@@ -890,7 +947,8 @@ header {
     max-width: 71.84rem;
     transition: .2s;
 }
-.reservation>.content>form>.buttonWithText:active{
+
+.reservation>.content>form>.buttonWithText:active {
     background-color: var(--blue);
 }
 
@@ -922,10 +980,11 @@ header {
     display: inline;
 }
 
-.contact>.content>.container>.addressinfo{
+.contact>.content>.container>.addressinfo {
     margin-bottom: 2rem;
 }
-.contact>.content>.container>.TelephoneNumberInfo>button{
+
+.contact>.content>.container>.TelephoneNumberInfo>button {
     display: flex;
     background-color: var(--dark-blue);
     border: none;
@@ -939,13 +998,13 @@ header {
     border-color: var(--dark-blue);
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>button>#phone{
+.contact>.content>.container>.TelephoneNumberInfo>button>#phone {
     position: absolute;
     top: 0;
     left: 0;
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>button>#phoneHov{
+.contact>.content>.container>.TelephoneNumberInfo>button>#phoneHov {
     position: absolute;
     top: 0;
     left: 0;
@@ -956,42 +1015,44 @@ header {
     margin-left: 21px;
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:hover p{
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:hover p {
     color: var(--back-button-color);
     transition: .3s;
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:hover #phone{
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:hover #phone {
     opacity: 0;
     transition: .3s;
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:hover #phoneHov{
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:hover #phoneHov {
     opacity: 1;
     transition: .3s;
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active #phone{
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active #phone {
     opacity: 1;
     transition: .3s;
 }
 
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active #phoneHov{
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active #phoneHov {
     opacity: 0;
     transition: .3s;
 }
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active p{
+
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active p {
     color: var(--text-color);
     transition: .3s;
 }
-.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active{
+
+.contact>.content>.container>.TelephoneNumberInfo>.phoneBtn:active {
     border: solid;
     border-color: rgba(255, 255, 255, 0.5);
     border-width: 0.1rem;
     border-radius: 0.5rem;
 }
 
-.contact>.content>.container>.EmailInfo>button{
+.contact>.content>.container>.EmailInfo>button {
     display: flex;
     background-color: var(--dark-blue);
     border: none;
@@ -1005,57 +1066,62 @@ header {
     border-width: 0.1rem;
     border-color: var(--dark-blue);
 }
-.contact>.content>.container>.EmailInfo>button>#email{
+
+.contact>.content>.container>.EmailInfo>button>#email {
     position: absolute;
     top: 0;
     left: 0;
 }
-.contact>.content>.container>.EmailInfo>button>#emailHov{
+
+.contact>.content>.container>.EmailInfo>button>#emailHov {
     position: absolute;
     top: 0;
     left: 0;
     opacity: 0;
 }
+
 .contact>.content>.container>.EmailInfo>button>p {
     margin-left: 21px;
 }
 
-.contact>.content>.container>.EmailInfo>.emailBtn:hover p{
+.contact>.content>.container>.EmailInfo>.emailBtn:hover p {
     color: var(--back-button-color);
     transition: .3s;
 }
 
-.contact>.content>.container>.EmailInfo>.emailBtn:hover #email{
+.contact>.content>.container>.EmailInfo>.emailBtn:hover #email {
     opacity: 0;
     transition: .3s;
 }
 
-.contact>.content>.container>.EmailInfo>.emailBtn:hover #emailHov{
+.contact>.content>.container>.EmailInfo>.emailBtn:hover #emailHov {
     opacity: 1;
     transition: .3s;
 }
 
-.contact>.content>.container>.EmailInfo>.emailBtn:active #email{
+.contact>.content>.container>.EmailInfo>.emailBtn:active #email {
     opacity: 1;
     transition: .3s;
 }
 
-.contact>.content>.container>.EmailInfo>.emailBtn:active #emailHov{
+.contact>.content>.container>.EmailInfo>.emailBtn:active #emailHov {
     opacity: 0;
     transition: .3s;
 }
-.contact>.content>.container>.EmailInfo>.emailBtn:active p{
+
+.contact>.content>.container>.EmailInfo>.emailBtn:active p {
     color: var(--text-color);
     transition: .3s;
 }
-.contact>.content>.container>.EmailInfo>.emailBtn:active{
+
+.contact>.content>.container>.EmailInfo>.emailBtn:active {
     border: solid;
     border-color: rgba(255, 255, 255, 0.5);
     border-width: 0.1rem;
     border-radius: 0.5rem;
 }
 
-.contact>.content>.container>.addressinfo>button{
+.contact>.content>.container>.addressinfo>button {
     display: flex;
     background-color: var(--dark-blue);
     border: none;
@@ -1068,13 +1134,13 @@ header {
     border-color: var(--dark-blue);
 }
 
-.contact>.content>.container>.addressinfo>button>#address{
+.contact>.content>.container>.addressinfo>button>#address {
     position: absolute;
     top: 0;
     left: 0;
 }
 
-.contact>.content>.container>.addressinfo>button>#addressHov{
+.contact>.content>.container>.addressinfo>button>#addressHov {
     position: absolute;
     top: 0;
     left: 0;
@@ -1087,12 +1153,12 @@ header {
     margin-left: 21px;
 }
 
-.contact>.content>.container>.addressinfo>.addressBtn:hover p{
+.contact>.content>.container>.addressinfo>.addressBtn:hover p {
     color: var(--back-button-color);
     transition: .3s;
 }
 
-.contact>.content>.container>.addressinfo>.addressBtn:hover #address{
+.contact>.content>.container>.addressinfo>.addressBtn:hover #address {
     opacity: 0;
     transition: .3s;
 }
@@ -1102,20 +1168,22 @@ header {
     transition: .3s;
 }
 
-.contact>.content>.container>.addressinfo>.addressBtn:active #address{
+.contact>.content>.container>.addressinfo>.addressBtn:active #address {
     opacity: 1;
     transition: .3s;
 }
 
-.contact>.content>.container>.addressinfo>.addressBtn:active #addressHov{
+.contact>.content>.container>.addressinfo>.addressBtn:active #addressHov {
     opacity: 0;
     transition: .3s;
 }
-.contact>.content>.container>.addressinfo>.addressBtn:active p{
+
+.contact>.content>.container>.addressinfo>.addressBtn:active p {
     color: var(--text-color);
     transition: .3s;
 }
-.contact>.content>.container>.addressinfo>.addressBtn:active{
+
+.contact>.content>.container>.addressinfo>.addressBtn:active {
     border: solid;
     border-color: rgba(255, 255, 255, 0.5);
     border-width: 0.1rem;
@@ -1134,16 +1202,7 @@ header {
     display: inline-block;
 }
 
-#insta{
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 3.6rem;
-    height: 3.6rem;
-    transition: .3s;
-}
-#instaHover{
-    opacity: 0;
+#insta {
     position: absolute;
     top: 0;
     left: 0;
@@ -1152,7 +1211,7 @@ header {
     transition: .3s;
 }
 
-#instaActive{
+#instaHover {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1162,13 +1221,24 @@ header {
     transition: .3s;
 }
 
-#tele{
+#instaActive {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3.6rem;
+    height: 3.6rem;
+    transition: .3s;
+}
+
+#tele {
     position: absolute;
     top: 0;
     left: 0;
     transition: .3s;
 }
-#teleHover{
+
+#teleHover {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1176,7 +1246,7 @@ header {
     transition: .3s;
 }
 
-#teleActive{
+#teleActive {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1184,13 +1254,14 @@ header {
     transition: .3s;
 }
 
-#vk{
+#vk {
     position: absolute;
     top: 0;
     left: 0;
     transition: .3s;
 }
-#vkHover{
+
+#vkHover {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1198,7 +1269,7 @@ header {
     transition: .3s;
 }
 
-#vkActive{
+#vkActive {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1206,13 +1277,14 @@ header {
     transition: .3s;
 }
 
-#yt{
+#yt {
     position: absolute;
     top: 0;
     left: 0;
     transition: .3s;
 }
-#ytHover{
+
+#ytHover {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1220,7 +1292,7 @@ header {
     transition: .3s;
 }
 
-#ytActive{
+#ytActive {
     opacity: 0;
     position: absolute;
     top: 0;
@@ -1228,63 +1300,67 @@ header {
     transition: .3s;
 }
 
-.SociallistItem:hover #insta{
+.SociallistItem:hover #insta {
     opacity: 0;
 }
 
-.SociallistItem:hover #instaHover{
+.SociallistItem:hover #instaHover {
     opacity: 1;
 }
 
-.SociallistItem:active #instaActive{
+.SociallistItem:active #instaActive {
     opacity: 1;
 }
-.SociallistItem:active #instaHover{
+
+.SociallistItem:active #instaHover {
     opacity: 0;
 }
 
-.SociallistItem:hover #tele{
+.SociallistItem:hover #tele {
     opacity: 0;
 }
 
-.SociallistItem:hover #teleHover{
+.SociallistItem:hover #teleHover {
     opacity: 1;
 }
 
-.SociallistItem:active #teleActive{
+.SociallistItem:active #teleActive {
     opacity: 1;
 }
-.SociallistItem:active #teleHover{
+
+.SociallistItem:active #teleHover {
     opacity: 0;
 }
 
-.SociallistItem:hover #vk{
+.SociallistItem:hover #vk {
     opacity: 0;
 }
 
-.SociallistItem:hover #vkHover{
+.SociallistItem:hover #vkHover {
     opacity: 1;
 }
 
-.SociallistItem:active #vkActive{
+.SociallistItem:active #vkActive {
     opacity: 1;
 }
-.SociallistItem:active #vkHover{
+
+.SociallistItem:active #vkHover {
     opacity: 0;
 }
 
-.SociallistItem:hover #yt{
+.SociallistItem:hover #yt {
     opacity: 0;
 }
 
-.SociallistItem:hover #ytHover{
+.SociallistItem:hover #ytHover {
     opacity: 1;
 }
 
-.SociallistItem:active #ytActive{
+.SociallistItem:active #ytActive {
     opacity: 1;
 }
-.SociallistItem:active #ytHover{
+
+.SociallistItem:active #ytHover {
     opacity: 0;
 }
 
@@ -1293,12 +1369,14 @@ header {
     max-width: 48.6rem;
     min-width: 29rem;
 }
-.contact{
+
+.contact {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-#contactTitleWrap{
+
+#contactTitleWrap {
     display: block;
 }
 
@@ -1327,7 +1405,8 @@ footer>.container>.AboutUs>.AboutRestoraunt>ul {
     margin-top: 1.6rem;
     margin-bottom: 2rem;
 }
-footer>.container>.AboutUs>.AboutRestoraunt{
+
+footer>.container>.AboutUs>.AboutRestoraunt {
     text-align: center;
 }
 
@@ -1338,11 +1417,12 @@ footer>.container>.AboutUs>.AboutRestoraunt>ul>li {
     line-height: 120%;
 }
 
-footer>.container>.AboutUs>.AboutRestoraunt>ul>li:hover a{
+footer>.container>.AboutUs>.AboutRestoraunt>ul>li:hover a {
     transition: .3s;
     color: var(--back-button-color);
 }
-footer>.container>.AboutUs>.AboutRestoraunt>ul>li:active a{
+
+footer>.container>.AboutUs>.AboutRestoraunt>ul>li:active a {
     font-weight: bold;
 }
 
@@ -1352,7 +1432,8 @@ footer>.container>.AboutUs>.ForCustomers>ul {
     margin-top: 1.6rem;
     margin-bottom: 0;
 }
-footer>.container>.AboutUs>.ForCustomers{
+
+footer>.container>.AboutUs>.ForCustomers {
     text-align: center;
 }
 
@@ -1363,11 +1444,12 @@ footer>.container>.AboutUs>.ForCustomers>ul>li {
     line-height: 120%;
 }
 
-footer>.container>.AboutUs>.ForCustomers>ul>li:hover a{
+footer>.container>.AboutUs>.ForCustomers>ul>li:hover a {
     transition: .3s;
     color: var(--back-button-color);
 }
-footer>.container>.AboutUs>.ForCustomers>ul>li:active a{
+
+footer>.container>.AboutUs>.ForCustomers>ul>li:active a {
     transition: .3s;
     font-weight: bold;
 }
@@ -1394,35 +1476,41 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
 
 /* TABLET */
 @media (min-width: 740px) {
+
     .banner,
     .about,
     .delivery,
     .review,
     .reservation,
     .contact,
-    .menu,  
+    .menu,
     .sale,
     .saleNavigation,
     header,
-    .bannerContainer, footer>.container {
+    .bannerContainer,
+    footer>.container {
         width: 740px;
         margin-right: auto;
         margin-left: auto;
         padding: 0;
     }
-    .dishes>.arrow>.arrowButton{
+
+    .dishes>.arrow>.arrowButton {
         padding: 0;
     }
-    footer>.container{
+
+    footer>.container {
         padding: 6rem 0 6rem 0;
     }
+
     .delivery,
     .review,
     .reservation,
-    .menu,  
-    .sale{
+    .menu,
+    .sale {
         margin-top: 12rem;
     }
+
     h1 {
         font-size: 5.2rem;
         line-height: 100%;
@@ -1454,7 +1542,7 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
         display: inline;
         vertical-align: middle;
     }
-    
+
     .MenuHrefButton {
         font-size: 1.8rem;
         line-height: 120%;
@@ -1474,10 +1562,12 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
         font-size: 1.8rem;
         line-height: 120%;
     }
-    .arrow{
+
+    .arrow {
         display: flex;
         justify-content: space-between;
     }
+
     /* HEADER */
     .SiteLogo {
         width: 15.1rem;
@@ -1489,132 +1579,160 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
         width: 240px;
         margin-top: 3rem;
     }
-    .banner>.bannerContainer>.BannerMainContainer{
+
+    .banner>.bannerContainer>.BannerMainContainer {
         align-items: flex-start;
         width: 24rem;
         align-self: flex-start;
         margin: 0;
     }
-    .bannerContainer{
+
+    .bannerContainer {
         display: flex;
         justify-content: space-between;
         margin-top: 3rem;
     }
-    .FFnDContainer{
+
+    .FFnDContainer {
         width: 24rem;
         display: flex;
         flex-direction: column;
         gap: 3rem;
     }
+
     .banner>.RestorauntTitle {
         font-size: 15.8rem;
     }
-    .banner>.bannerContainer>.FFnDContainer>.FreshFishBlock{
-        margin-top: 0;
-    }  
 
-    .FFnDContainer img{
+    .banner>.bannerContainer>.FFnDContainer>.FreshFishBlock {
+        margin-top: 0;
+    }
+
+    .FFnDContainer img {
         width: 3rem;
         height: 3rem;
     }
 
-    .ShrimpImg{
+    .ShrimpImg {
         transform: rotate(0deg);
         right: 31rem;
         top: 11.8rem;
     }
-    .banner>.title>span{
+
+    .banner>.title>span {
         margin-left: 16.8rem;
     }
-    .banner{
+
+    .banner {
         overflow: hidden;
     }
+
     /* ABOUT SECTION */
-    #aboutTitleOne{
+    #aboutTitleOne {
         margin-left: 10rem;
     }
-    .about{
+
+    .about {
         margin-top: 13rem;
     }
-    #Title{
+
+    #Title {
         margin-left: 10rem;
     }
-    .about>.OurHistoryContainer>picture{
+
+    .about>.OurHistoryContainer>picture {
         position: absolute;
     }
-    .about>.OurHistoryContainer{
+
+    .about>.OurHistoryContainer {
         align-items: flex-end;
     }
-    .about>.OurHistoryContainer>.OurHistoryTextBlock{
+
+    .about>.OurHistoryContainer>.OurHistoryTextBlock {
         display: flex;
         align-self: flex-start;
         flex-direction: column;
         width: 30rem;
     }
-    
+
     /* MENU SECTION */
-    .menu>.dishes{
+    .menu>.dishes {
         padding: 0;
     }
-    .dishImage{
+
+    .dishImage {
         top: 3rem;
         right: -9rem;
     }
-    .arrow{
+
+    .arrow {
         position: absolute;
         width: 68rem;
         top: 16.8rem;
         margin: 0 2rem 0 2rem;
     }
-    .MenuBlockcontainer{
+
+    .MenuBlockcontainer {
         margin: 0;
         padding: 4.6rem 0 0 6rem;
         width: 23.1rem;
     }
-    .dishes{
+
+    .dishes {
         margin-top: 0;
     }
-    .dishes>.MenuBlockcontainer>.cartMenuBtn>.buttonWithText{
+
+    .dishes>.MenuBlockcontainer>.cartMenuBtn>.buttonWithText {
         width: 18rem;
         height: 5.4rem;
     }
-    .dishes{
+
+    .dishes {
         text-align: start;
         height: 36rem;
     }
-    .cartMenuBtn>.activeMenuBtn{
+
+    .cartMenuBtn>.activeMenuBtn {
         height: 5.4rem;
         width: 18rem;
     }
-    .cartMenuBtn>.activeMenuBtn>button{
+
+    .cartMenuBtn>.activeMenuBtn>button {
         height: 5.4rem;
         width: 5.4rem;
     }
-    .cartMenuBtn>.activeMenuBtn>button>img{
+
+    .cartMenuBtn>.activeMenuBtn>button>img {
         height: 5.4rem;
         width: 5.4rem;
     }
-    .cartMenuBtn>button{
+
+    .cartMenuBtn>button {
         left: 0;
     }
+
     /* DELIVERY SECTION */
-    .prosAndCons{
+    .prosAndCons {
         display: flex;
         justify-content: space-between;
     }
-    .DeliveryProsThree{
+
+    .DeliveryProsThree {
         align-self: center;
     }
-    .prosAndCons .DeliveryProsNum{
+
+    .prosAndCons .DeliveryProsNum {
         margin-bottom: 1rem;
     }
+
     /* REVIEW SECTION */
-    .review>.TextContainer>p{
+    .review>.TextContainer>p {
         margin-left: auto;
         margin-right: auto;
         width: 34.7rem;
     }
-    .review>.TextContainer>.arrow{
+
+    .review>.TextContainer>.arrow {
         display: flex;
         position: absolute;
         width: 8.2rem;
@@ -1622,290 +1740,362 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
         top: 3.3rem;
         margin-top: 0;
     }
-    .review>.TextContainer{
+
+    .review>.TextContainer {
         position: relative;
     }
-    .review>.TextContainer>.arrow>#rightArrow{
+
+    .review>.TextContainer>.arrow>#rightArrow {
         margin-right: 4rem;
     }
-    .reviewItemOne{
+
+    .reviewItemOne {
         width: 18rem;
         height: 26rem;
     }
-    .reviewBlock{
+
+    .reviewBlock {
         margin-top: 4rem;
     }
-    .title>h2{
+
+    .title>h2 {
         margin-bottom: 2rem;
     }
+
     /* SALE SECTION */
-    .dishImageTwo{
+    .dishImageTwo {
         right: -6.1rem;
         top: 3rem;
     }
-    .promotion{
+
+    .promotion {
         padding: 0;
         height: 36rem;
         margin-top: 3rem;
     }
-   .saleBlockcontainer{
+
+    .saleBlockcontainer {
         padding: 4.5rem 0 0 7.1rem;
         margin: 0;
         width: 23.1rem;
         text-align: left;
-   }
-   .saleBlockcontainer>.buttonWithText{
+    }
+
+    .saleBlockcontainer>.buttonWithText {
         width: 18rem;
-   }
-   /* RESERVATION SECTION */
-   .reservation>.content>form>input{
-    width: 71.84rem;
-    font-size: 1.6rem;
-    height: 3.74rem;
-   }
-   .reservation>.content>form>.YourWishes{
-    width: 71.84rem;
-    font-size: 1.6rem;
-    height: 12.84rem;
-   }
-   .reservation>.content>form>.NOF{
-    grid-area: in3;
-    width: 21.84rem;
-    margin-left: 50rem;
-   }
-   .reservation>.content>form>.date{
-    width: 21.84rem;  
-    margin-right: 50rem;  
-   }
-   .reservation>.content>form>.time{
-    width: 21.84rem;    
-    margin-right: 15rem;
-   }
-   .reservation>.content>form>.label5{
-    grid-area: lb3;
-    margin-left: 36.6rem;
-    margin-right: 0;
-   }
-   .reservation>.content>form>.label2{
-    grid-area: lb1;
-    margin-right: 0;
-    margin-left: 7.7rem;
-   }
-   .reservation>.content>form>.label1{
-    margin-right: 71rem;
-   }
-   .reservation>.content>form>.label3{
-    margin-right: 70rem;
-   }
-   .reservation>.content>form>.label4{
-    margin-right: 19.1rem;
-    margin-left: 0;
-   }
-   
-   .reservation>.content>form>.label6{
-    margin-right: 61rem;
-   }
-   .reservation>.content>form>.ClientPhone{
-    grid-area: in1;
-    width: 34.34rem;
-    margin-left: 37.5rem;
-   }
-   .reservation>.content>form>.label1, .label2, .label3, .label4, .label5, .label6{
-    margin-bottom: 0.8rem;
-   }
-   .reservation>.content>form>.clientFIO{
-    width: 34.34rem;
-    margin-right: 37.5rem;
-   }
-   .reservation>.content>form>.buttonWithText{
-    width: 74rem;
-    height: 5.4rem;
-    margin-bottom: 15rem;
-   }
-   .reservation>.content>picture>img{
-    margin-top: 4rem;
-    margin-bottom: 3rem;
-   }
-   /* CONTACT SECTION */
-   .contactImage{
-    position: absolute;
-    right: 37.5rem;
-   }
-   .contact{
-    position: relative;
-    margin-bottom: 15rem;
-   }
-   .contact>.content>.container{
-    margin-left: 43rem;
-    width: 30rem;
-   }
-   .contact>.content>.container>h3>#contactTitleNoWrap{
-    text-wrap: nowrap;
-    display: block;
-    width: 300px;
-   }
-   .contact>.SocialList{
-    display: flex;
-    gap: 1rem;
-   }
-   .contact>.content>.container>.addressinfo{
-    margin-bottom: 3.6rem;
-   }
-   .contact .Emailinfo{
-    margin-bottom: 3.6rem;
-   }
-   .contact > .content > .container > .EmailInfo > button{
-    width: 17.3rem;
-   }
-   .contact > .content > .container > .TelephoneNumberInfo > button{
-    width: 15.3rem;
-    height: 2.1rem;
-   }
-   .contact > .content > .container > .addressinfo > button{
-    width: 23.3rem;
-    height: 2.2rem;
-   }
-   .contact > .content > .container > .TelephoneNumberInfo > button > #phoneHov{
-    width: 2rem;
-    height: 2rem;
-   }
-   .contact > .content > .container > .TelephoneNumberInfo > button > #phone{
-    width: 2rem;
-    height: 2rem;
-   }
-   .contact > .content > .container > .EmailInfo > button > #email{
-    width: 2rem;
-    height: 2rem;
-   }
-   .contact > .content > .container > .EmailInfo > button > #emailHov{
-    width: 2rem;
-    height: 2rem;
-   }
-   .contact > .content > .container > .addressinfo > button > #address{
-    width: 2rem;
-    height: 2rem;
-   }
-   .contact > .content > .container > .addressinfo > button > #addressHov{
-    width: 2rem;
-    height: 2rem;
-   }
+    }
 
-   #insta{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #instaHover{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #instaActive{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
+    /* RESERVATION SECTION */
+    .reservation>.content>form>input {
+        width: 71.84rem;
+        font-size: 1.6rem;
+        height: 3.74rem;
+    }
 
-   #tele{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #teleHover{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #teleActive{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #yt{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #ytHover{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #ytActive{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #vk{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #vkHover{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   #vkActive{
-    width: 4.6rem;
-    height: 4.6rem;
-   }
-   .SocialList{
-    display: flex;
-    gap: 2rem;
-   }
-   /* FOOTER */
-   footer>.container>.RestorauntTitle{
-    font-size: 15.8rem;
-   }
-   footer>.container>.DesingBySshultse>p{
-    display: flex;
-    justify-content: space-between;
-   }
-   footer>.container>.DesingBySshultse>.PolicyPersonalDataText{
-    display: inline;
-   }
-   footer>.container>.AboutUs{
-    display: flex;
-    gap: 5rem;
-   }
-   footer>.container>.AboutUs>.AboutRestoraunt{
-    text-align: left;
-   }
-   footer>.container>.AboutUs>.ForCustomers{
-    text-align: left;
-   }
-   footer>.container>.AboutUs>.ForCustomers>ul>li>a{
-    font-size: 1.6rem;
-   }
-   footer>.container>.AboutUs>.AboutRestoraunt>ul>li>a{
-    font-size: 1.6rem;
-   }
+    .reservation>.content>form>.YourWishes {
+        width: 71.84rem;
+        font-size: 1.6rem;
+        height: 12.84rem;
+    }
+
+    .reservation>.content>form>.NOF {
+        grid-area: in3;
+        width: 21.84rem;
+        margin-left: 50rem;
+    }
+
+    .reservation>.content>form>.date {
+        width: 21.84rem;
+        margin-right: 50rem;
+    }
+
+    .reservation>.content>form>.time {
+        width: 21.84rem;
+        margin-right: 15rem;
+    }
+
+    .reservation>.content>form>.label5 {
+        grid-area: lb3;
+        margin-left: 36.6rem;
+        margin-right: 0;
+    }
+
+    .reservation>.content>form>.label2 {
+        grid-area: lb1;
+        margin-right: 0;
+        margin-left: 7.7rem;
+    }
+
+    .reservation>.content>form>.label1 {
+        margin-right: 71rem;
+    }
+
+    .reservation>.content>form>.label3 {
+        margin-right: 70rem;
+    }
+
+    .reservation>.content>form>.label4 {
+        margin-right: 19.1rem;
+        margin-left: 0;
+    }
+
+    .reservation>.content>form>.label6 {
+        margin-right: 61rem;
+    }
+
+    .reservation>.content>form>.ClientPhone {
+        grid-area: in1;
+        width: 34.34rem;
+        margin-left: 37.5rem;
+    }
+
+    .reservation>.content>form>.label1,
+    .label2,
+    .label3,
+    .label4,
+    .label5,
+    .label6 {
+        margin-bottom: 0.8rem;
+    }
+
+    .reservation>.content>form>.clientFIO {
+        width: 34.34rem;
+        margin-right: 37.5rem;
+    }
+
+    .reservation>.content>form>.buttonWithText {
+        width: 74rem;
+        height: 5.4rem;
+        margin-bottom: 15rem;
+    }
+
+    .reservation>.content>picture>img {
+        margin-top: 4rem;
+        margin-bottom: 3rem;
+    }
+
+    /* CONTACT SECTION */
+    .contactImage {
+        position: absolute;
+        right: 37.5rem;
+    }
+
+    .contact {
+        position: relative;
+        margin-bottom: 15rem;
+    }
+
+    .contact>.content>.container {
+        margin-left: 43rem;
+        width: 30rem;
+    }
+
+    .contact>.content>.container>h3>#contactTitleNoWrap {
+        text-wrap: nowrap;
+        display: block;
+        width: 300px;
+    }
+
+    .contact>.SocialList {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .contact>.content>.container>.addressinfo {
+        margin-bottom: 3.6rem;
+    }
+
+    .contact .Emailinfo {
+        margin-bottom: 3.6rem;
+    }
+
+    .contact>.content>.container>.EmailInfo>button {
+        width: 17.3rem;
+    }
+
+    .contact>.content>.container>.TelephoneNumberInfo>button {
+        width: 15.3rem;
+        height: 2.1rem;
+    }
+
+    .contact>.content>.container>.addressinfo>button {
+        width: 23.3rem;
+        height: 2.2rem;
+    }
+
+    .contact>.content>.container>.TelephoneNumberInfo>button>#phoneHov {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .contact>.content>.container>.TelephoneNumberInfo>button>#phone {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .contact>.content>.container>.EmailInfo>button>#email {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .contact>.content>.container>.EmailInfo>button>#emailHov {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .contact>.content>.container>.addressinfo>button>#address {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .contact>.content>.container>.addressinfo>button>#addressHov {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    #insta {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #instaHover {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #instaActive {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #tele {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #teleHover {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #teleActive {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #yt {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #ytHover {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #ytActive {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #vk {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #vkHover {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    #vkActive {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+
+    .SocialList {
+        display: flex;
+        gap: 2rem;
+    }
+
+    /* FOOTER */
+    footer>.container>.RestorauntTitle {
+        font-size: 15.8rem;
+    }
+
+    footer>.container>.DesingBySshultse>p {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    footer>.container>.DesingBySshultse>.PolicyPersonalDataText {
+        display: inline;
+    }
+
+    footer>.container>.AboutUs {
+        display: flex;
+        gap: 5rem;
+    }
+
+    footer>.container>.AboutUs>.AboutRestoraunt {
+        text-align: left;
+    }
+
+    footer>.container>.AboutUs>.ForCustomers {
+        text-align: left;
+    }
+
+    footer>.container>.AboutUs>.ForCustomers>ul>li>a {
+        font-size: 1.6rem;
+    }
+
+    footer>.container>.AboutUs>.AboutRestoraunt>ul>li>a {
+        font-size: 1.6rem;
+    }
 }
+
 /* DESCTOP */
 @media (min-width: 1200px) {
+
     .banner,
     .about,
     .delivery,
     .review,
     .reservation,
     .contact,
-    .menu,  
+    .menu,
     .sale,
     .saleNavigation,
     header,
-    .bannerContainer, footer>.container {
+    .bannerContainer,
+    footer>.container {
         width: 1200px;
         margin-right: auto;
         margin-left: auto;
         padding: 0;
     }
+
     .delivery,
     .review,
     .reservation,
-    .menu,  
+    .menu,
     .sale,
-    .about{
+    .about {
         margin-bottom: 15rem;
     }
-    .contact{
+
+    .contact {
         margin-bottom: 16.2rem;
     }
-    .about{
+
+    .about {
         margin: 18.5rem 0 0 0;
     }
-    .dishes>.arrow>.arrowButton{
+
+    .dishes>.arrow>.arrowButton {
         padding: 0;
     }
+
     h1 {
         font-size: 8rem;
         line-height: 100%;
@@ -1930,7 +2120,7 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
         font-size: 1.8rem;
         line-height: 120%;
     }
-    
+
     .MenuHrefButton {
         font-size: 2.4rem;
         line-height: 120%;
@@ -1950,396 +2140,482 @@ footer>.container>.AboutUs>.AquarimCopyrightText {
         font-size: 2.4rem;
         line-height: 120%;
     }
-    
-    footer>.container>.RestorauntTitle{
-    font-size: 25.6rem;
-   }
-   .banner>.RestorauntTitle{
-    font-size: 25.6rem;
-    margin-top: 2rem;
-    margin-bottom: 2.8rem;
-   }
-   #Title{
-    margin-left: 12rem;
-   }
-   /* HEADER */
-   header>nav{
-    display: flex;
-    gap: 3.6rem;
-    margin-top: 1rem;
-    height: 6.2rem;
-    vertical-align: middle;
-   }
-   header>nav>a:hover{
-    color: var(--back-button-color);
-   }
-   header>nav>a:active{
-    font-weight: bold;
-    color: var(--text-color);
-   }
 
-   header>nav>a{
-    font-size: 1.6rem;
-    font-family: "Gilory Regular";
-    display: grid;
-    place-items: center;
-    transition: .2s;
-   }
-   header>.cart{
-    display: block;
-    background-color: var(--dark-blue);
-    border-style: none;
-    width: fit-content;
-    padding: 0;
-    height: 5.6rem;
-    margin-top: 1.3rem  ;
-    position: absolute;
-    transition: .2s;
-   }
-   #cartHover{
-    opacity: 0;
-    position: absolute;
-    top: 0;
-    left: 0;
-    transition: .2s;
-   }
-   #cartActive{
-    opacity: 0;
-    position: absolute;
-    top: 0;
-    left: 0;
-    transition: .2s;
-   }
-   header>.cart{
-    position: relative;
-   }
-   header>.cart:hover #cart{
-    opacity: 0;
-   }
-   header>.cart:hover #cartHover{
-    opacity: 1;
-   }
-   header>.cart:hover{
-    cursor: pointer;
-    transition: .2s;
-   }
-   header>.cart:active #cartHover{
-    opacity: 0;
-   }
-   header>.cart:active #cart{
-    opacity: 0;
-   }
-   header>.cart:active #cartActive{
-    opacity: 1;
-   }
-   header>.BurgerMenuButton{
-    display: none;
-   }
+    footer>.container>.RestorauntTitle {
+        font-size: 25.6rem;
+    }
 
-   /* BANNER SECTION */
-   .banner>.title>span{
-    margin-left: 31.8rem;
-   }
-   .ShrimpImg{
-    top: 8.8rem;
-    right: 50rem;
-   }
-   .banner>.bannerContainer>.BannerMainContainer{
-    width: 37rem;
-   }
-   .mainBannerContainerMenuButton {
+    .banner>.RestorauntTitle {
+        font-size: 25.6rem;
+        margin-top: 2rem;
+        margin-bottom: 2.8rem;
+    }
+
+    #Title {
+        margin-left: 12rem;
+    }
+
+    /* HEADER */
+    header>nav {
+        display: flex;
+        gap: 3.6rem;
+        margin-top: 1rem;
+        height: 6.2rem;
+        vertical-align: middle;
+    }
+
+    header>nav>a:hover {
+        color: var(--back-button-color);
+    }
+
+    header>nav>a:active {
+        font-weight: bold;
+        color: var(--text-color);
+    }
+
+    header>nav>a {
+        font-size: 1.6rem;
+        font-family: "Gilory Regular";
+        display: grid;
+        place-items: center;
+        transition: .2s;
+    }
+
+    header>.cart {
+        display: block;
+        background-color: var(--dark-blue);
+        border-style: none;
+        width: fit-content;
+        padding: 0;
+        height: 5.6rem;
+        margin-top: 1.3rem;
+        position: absolute;
+        transition: .2s;
+    }
+
+    #cartHover {
+        opacity: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: .2s;
+    }
+
+    #cartActive {
+        opacity: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: .2s;
+    }
+
+    header>.cart {
+        position: relative;
+    }
+
+    header>.cart:hover #cart {
+        opacity: 0;
+    }
+
+    header>.cart:hover #cartHover {
+        opacity: 1;
+    }
+
+    header>.cart:hover {
+        cursor: pointer;
+        transition: .2s;
+    }
+
+    header>.cart:active #cartHover {
+        opacity: 0;
+    }
+
+    header>.cart:active #cart {
+        opacity: 0;
+    }
+
+    header>.cart:active #cartActive {
+        opacity: 1;
+    }
+
+    header>.BurgerMenuButton {
+        display: none;
+    }
+
+    /* BANNER SECTION */
+    .banner>.title>span {
+        margin-left: 31.8rem;
+    }
+
+    .ShrimpImg {
+        top: 8.8rem;
+        right: 50rem;
+    }
+
+    .banner>.bannerContainer>.BannerMainContainer {
+        width: 37rem;
+    }
+
+    .mainBannerContainerMenuButton {
         font-size: 2.4rem;
         width: 240px;
         margin-top: 4rem;
     }
-    .banner>.bannerContainer>.FFnDContainer{
+
+    .banner>.bannerContainer>.FFnDContainer {
         width: 38.7rem;
     }
-    .FFnDContainer img{
+
+    .FFnDContainer img {
         width: 4.4rem;
         height: 4.4rem;
     }
+
     /* ABOUT SECTION */
-    .about{
+    .about {
         position: relative;
     }
-    .about>.OurHistoryContainer>.OurHistoryTextBlock{
+
+    .about>.OurHistoryContainer>.OurHistoryTextBlock {
         width: 48.8rem;
         margin-top: 5.4rem;
     }
-    .about>.OurHistoryContainer>.OurHistoryTextBlock>a{
+
+    .about>.OurHistoryContainer>.OurHistoryTextBlock>a {
         margin: 6rem 0 0 0;
         padding: 2.18rem 0 2.18rem;
         width: 28.5rem;
     }
-    .about>picture{
+
+    .about>picture {
         top: 14.4rem;
     }
-    .about>.OurHistoryContainer>.OurHistoryTextBlock>.HrefButton:hover{
+
+    .about>.OurHistoryContainer>.OurHistoryTextBlock>.HrefButton:hover {
         padding: 2.28rem 0.1rem 2.28rem 0.1rem;
     }
-    
+
     /* MENU SECTION */
-    .dishes{
+    .dishes {
         height: 39.1rem;
     }
-    .arrow{
+
+    .arrow {
         width: 118rem;
         top: 18.8rem;
         margin: 0;
     }
-    .dishImage{
+
+    .dishImage {
         top: -4rem;
         right: -14.3rem;
     }
-    .arrow>.arrowButton{
+
+    .arrow>.arrowButton {
         margin: 0 3rem 0 3rem;
     }
-    .MenuBlockcontainer{
+
+    .MenuBlockcontainer {
         width: 38.6rem;
         padding: 5rem 0 0 10rem;
     }
-    .MenuBlockcontainer>.cartMenuBtn>.buttonWithText{
+
+    .MenuBlockcontainer>.cartMenuBtn>.buttonWithText {
         width: 18rem;
         height: 6.7rem;
     }
-    .menu>.menuTitle>h2{
+
+    .menu>.menuTitle>h2 {
         margin-bottom: 6.4rem;
     }
-    .MenuHrefButton{
+
+    .MenuHrefButton {
         margin-top: 7.5rem;
     }
+
     /* DELIVERY SECTION */
-    .delivery>.content>picture{
+    .delivery>.content>picture {
         position: absolute;
         right: 36rem;
     }
-    .delivery>.content>.prosAndCons>.DeliveryProsThree{
+
+    .delivery>.content>.prosAndCons>.DeliveryProsThree {
         margin-left: 56rem;
     }
-    .delivery>.content{
+
+    .delivery>.content {
         position: relative;
     }
-    .delivery>.content h3{
+
+    .delivery>.content h3 {
         font-size: 2.4rem;
     }
-    .delivery>.content>.prosAndCons>.DeliveryProsOnT>.DeliveryProsTwo{
+
+    .delivery>.content>.prosAndCons>.DeliveryProsOnT>.DeliveryProsTwo {
         margin-top: 15.6rem;
     }
-    .prosAndCons .DeliveryProsNum{
+
+    .prosAndCons .DeliveryProsNum {
         margin-bottom: 1rem;
     }
+
     /* REVIEW SECTION */
-    .review>.TextContainer{
+    .review>.TextContainer {
         width: 79.3rem;
         margin-left: auto;
     }
-    .review>.TextContainer>p{
+
+    .review>.TextContainer>p {
         margin: 0;
         height: 6.6rem;
         width: 38.5rem;
     }
-    .review>.TextContainer>.arrow{
+
+    .review>.TextContainer>.arrow {
         margin: 0;
         right: 1.3rem;
     }
-    .review>.TextContainer>.arrow>.arrowButton{
+
+    .review>.TextContainer>.arrow>.arrowButton {
         margin: 0;
     }
-    .blockReview{
+
+    .blockReview {
         gap: 1.2rem;
     }
 
     /* SALE SECTION */
-    .promotion{
+    .promotion {
         height: 38.9rem;
     }
-    .promotion>.saleBlockcontainer{
+
+    .promotion>.saleBlockcontainer {
         width: 38.6rem;
         height: 28.9rem;
         padding: 5rem 0 0 10.1rem;
     }
-    .saleBlockcontainer>.buttonWithText{
+
+    .saleBlockcontainer>.buttonWithText {
         width: 23rem;
         height: 6.5rem;
     }
-    .dishImageTwo{
+
+    .dishImageTwo {
         top: -4rem;
         right: -14.3rem;
     }
 
-    /* RESERVATION SECTION */ 
-    .reservation>.content>form>.clientFIO{
+    /* RESERVATION SECTION */
+    .reservation>.content>form>.clientFIO {
         width: 26.34rem;
         margin-right: 46rem;
     }
-    .reservation>.content>form>.ClientPhone{
+
+    .reservation>.content>form>.ClientPhone {
         width: 26.34rem;
         margin-left: 15rem;
     }
-    .reservation>.content>form>.date{
+
+    .reservation>.content>form>.date {
         width: 15.84rem;
         margin-right: 56.5rem;
     }
-    .reservation>.content>form>.time{
+
+    .reservation>.content>form>.time {
         width: 15.84rem;
         margin-left: -16rem;
         margin-right: 0;
     }
-    .reservation>.content>form>.NOF{
+
+    .reservation>.content>form>.NOF {
         width: 15.84rem;
         margin-left: 25rem;
     }
-    .reservation>.content>form>.YourWishes{
+
+    .reservation>.content>form>.YourWishes {
         width: 56.84rem;
         margin-right: 15.5rem;
     }
-    .reservation>.content>form>.buttonWithText{
+
+    .reservation>.content>form>.buttonWithText {
         width: 59rem;
         height: 7.4rem;
         font-size: 2.4rem;
         margin-right: 15.5rem;
     }
-    .reservation>.content>form>.label2{
+
+    .reservation>.content>form>.label2 {
         margin-left: -5.7rem;
     }
-    .reservation>.content>form>.label4{
+
+    .reservation>.content>form>.label4 {
         margin-right: 28.1rem;
     }
-    .reservation>.content>form>.label5{
+
+    .reservation>.content>form>.label5 {
         margin-left: 19.6rem;
     }
-    .reservation>.content>form>.label6{
+
+    .reservation>.content>form>.label6 {
         text-wrap: nowrap;
         margin-right: 60rem;
     }
-    .reservation>.content>picture{
+
+    .reservation>.content>picture {
         position: absolute;
         right: 0;
     }
-    .reservation>.content>picture>img{
+
+    .reservation>.content>picture>img {
         margin: 0;
     }
-    .reservation{
+
+    .reservation {
         position: relative;
     }
-    .reservation>.content>form{
+
+    .reservation>.content>form {
         height: 54.6rem;
     }
 
     /* CONTACT SECTION */
-    .contactImage{
+    .contactImage {
         right: 61rem;
         top: 18.5rem;
     }
-    .contact>.content>.container{
+
+    .contact>.content>.container {
         margin-top: 6rem;
         width: 48.6rem;
         margin-left: 71.6rem;
     }
-    .contact .EmailInfo{
+
+    .contact .EmailInfo {
         margin-bottom: 3.6rem;
     }
-    .contact>.content>.container>.addressinfo{
+
+    .contact>.content>.container>.addressinfo {
         margin-bottom: 3.6rem;
     }
-    .SocialList>.SociallistItem>img{
+
+    .SocialList>.SociallistItem>img {
         width: 6rem;
         height: 6rem;
     }
-    .SocialList>.SociallistItem{
+
+    .SocialList>.SociallistItem {
         width: 6rem;
         height: 6rem;
     }
-    .contact > .content > .container > .EmailInfo > button{
+
+    .contact>.content>.container>.EmailInfo>button {
         width: 21.3rem;
         height: 20.4px;
     }
-    .contact > .content > .container > .addressinfo > button{
+
+    .contact>.content>.container>.addressinfo>button {
         height: 21.4px;
         width: 25rem;
     }
-    .contact > .content > .container > .TelephoneNumberInfo > button{
+
+    .contact>.content>.container>.TelephoneNumberInfo>button {
         height: 20.4px;
         width: 18rem;
     }
 
-    #insta{
-    width: 6rem;
-    height: 6rem;
-   }
-   #instaHover{
-    width: 6rem;
-    height: 6rem;
-   }
-   #instaActive{
-    width: 6rem;
-    height: 6rem;
-   }
+    #insta {
+        width: 6rem;
+        height: 6rem;
+    }
 
-   #tele{
-    width: 6rem;
-    height: 6rem;
-   }
-   #teleHover{
-    width: 6rem;
-    height: 6rem;
-   }
-   #teleActive{
-    width: 6rem;
-    height: 6rem;
-   }
-   #yt{
-    width: 6rem;
-    height: 6rem;
-   }
-   #ytHover{
-    width: 6rem;
-    height: 6rem;
-   }
-   #ytActive{
-    width: 6rem;
-    height: 6rem;
-   }
-   #vk{
-    width: 6rem;
-    height: 6rem;
-   }
-   #vkHover{
-    width: 6rem;
-    height: 6rem;
-   }
-   #vkActive{
-    width: 6rem;
-    height: 6rem;
-   }
-   .SocialList{
-    display: flex;
-    gap: 1rem;
-   }
+    #instaHover {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #instaActive {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #tele {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #teleHover {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #teleActive {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #yt {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #ytHover {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #ytActive {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #vk {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #vkHover {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    #vkActive {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    .SocialList {
+        display: flex;
+        gap: 1rem;
+    }
 
     /* FOOTER */
-    footer>.container{
+    footer>.container {
         padding: 6rem 12rem 6rem 12rem;
     }
-    footer>.container>.AboutUs{
+
+    footer>.container>.AboutUs {
         gap: 8.45rem;
     }
-    footer>.container>.AboutUs>.AquarimCopyrightText{
+
+    footer>.container>.AboutUs>.AquarimCopyrightText {
         margin-right: 20.5rem;
         text-wrap: nowrap;
         font-size: 1.8rem;
     }
-    footer>.container>.AboutUs>.AboutRestoraunt>ul>li>a{
+
+    footer>.container>.AboutUs>.AboutRestoraunt>ul>li>a {
         font-size: 1.8rem;
     }
-    footer>.container>.AboutUs>.ForCustomers>ul>li>a{
+
+    footer>.container>.AboutUs>.ForCustomers>ul>li>a {
         font-size: 1.8rem;
     }
-    footer>.container>.AboutUs>.AboutRestoraunt>h3{
+
+    footer>.container>.AboutUs>.AboutRestoraunt>h3 {
         text-wrap: nowrap;
     }
-    footer>.container>.AboutUs>.ForCustomers>h3{
+
+    footer>.container>.AboutUs>.ForCustomers>h3 {
         text-wrap: nowrap;
     }
 }

@@ -1,1 +1,1 @@
-Ссылка на сайт: https://basics-of-web-technologies-zularx.onrender.com/#
+Ссылка на сайт: https://zularx.github.io/AquarimCSSHTMLproject/

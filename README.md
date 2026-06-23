@@ -1,1 +1,1 @@
-Ссылка на сайт: https://zularx.github.io/AquarimCSSHTMLproject/
+Ссылка на сайт: https://nekoryn.github.io/MyFirstHtmlCssProject/
